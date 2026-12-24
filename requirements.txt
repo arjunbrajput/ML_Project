@@ -5,4 +5,5 @@ matplotlib
 seaborn
 catboost
 Xgboost 
+dill
 # -e .
